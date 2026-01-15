@@ -1,0 +1,19 @@
+{
+  "name": "playwright-ai-self-healing-hybrid",
+  "version": "1.1.0",
+  "scripts": {
+    "test": "playwright test",
+    "mcp": "node mcp/server.js",
+    "dashboard": "node scripts/generateHealingDashboard.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.42.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsdom": "^27.4.0",
+    "openai": "^4.20.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

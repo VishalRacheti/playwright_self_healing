@@ -1,0 +1,5 @@
+{
+  "login.username": "#user-name",
+  "login.password": "#password",
+  "login.button": "#login-button"
+}
